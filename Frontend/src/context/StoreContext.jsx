@@ -8,7 +8,7 @@ export const StoreContext = createContext(null);
 const StoreContextProvider = ({ children }) => {
   const [cartItems, setCartItems] = useState({});
   const { userData } = useContext(userDataContext);
-  const url = "https://fitnest-vj5g.onrender.com";
+  const url = "http://localhost:3000";
 
   // add to cart
   const addtoCart = (itemId) => {
