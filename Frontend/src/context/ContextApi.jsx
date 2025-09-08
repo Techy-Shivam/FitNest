@@ -4,7 +4,7 @@ export const authDataContext=createContext()
 
 const ContextApi = ({children}) => {
 
- let url="https://fitnest-vj5g.onrender.com/"
+ let url="https://fitnest-vj5g.onrender.com"
 
   let value={
     url
